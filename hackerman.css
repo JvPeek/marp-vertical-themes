@@ -1,0 +1,111 @@
+/* @theme hackerman */
+
+@import "default";
+
+:root {
+  width: 1080px;
+  height: 1920px;
+  --main-bg: #000000;
+  --main-fg: #00ff00;
+  --header-footer-bg: #003300;
+  --header-footer-fg: #00ff00;
+  --color-prettylights-syntax-comment: #006600;
+  --color-prettylights-syntax-constant: #00ff00;
+  --color-prettylights-syntax-entity: #ffff00;
+  --color-prettylights-syntax-keyword: #00ff00;
+  --color-prettylights-syntax-string: #00cc00;
+  --color-prettylights-syntax-variable: #00ff00;
+  --color-prettylights-syntax-punctuation: #00ff00;
+}
+
+section {
+  background-color: var(--main-bg);
+  color: var(--main-fg);
+  font-family: "Courier New", Courier, monospace;
+  font-size: 2.5em;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--main-fg);
+}
+
+pre {
+  background-color: #1a1a1a;
+  border: 1px solid var(--main-fg);
+  border-radius: 5px;
+}
+
+code {
+  background-color: #1a1a1a;
+  color: var(--main-fg);
+}
+
+table {
+  background-color: #1a1a1a;
+  border: 1px solid var(--main-fg);
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid var(--main-fg);
+  padding: 0.5em;
+}
+
+table tr {
+  background-color: transparent;
+}
+
+table tr:nth-child(2n) {
+  background-color: transparent;
+}
+
+a {
+  color: var(--main-fg);
+  text-decoration: none;
+  text-shadow: 0 0 5px var(--main-fg);
+}
+
+a:hover {
+  text-decoration: underline;
+  text-shadow: 0 0 10px var(--main-fg);
+}
+
+header, footer {
+  font-size: 1em;
+  color: var(--header-footer-fg);
+  background-color: var(--header-footer-bg);
+  padding: 0.2em 0.5em;
+  position: absolute;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+header {
+  top: 0;
+  left: 0;
+  text-align: center;
+}
+
+footer {
+  bottom: 0;
+  left: 0;
+  text-align: center;
+}
+
+section::after {
+  font-size: 0.8em;
+  color: var(--main-fg);
+  background-color: rgba(0,0,0,0.5);
+  padding: 0.2em 0.5em;
+  position: absolute;
+  bottom: 1em;
+  right: 1em;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.5em;
+  min-height: 1.5em;
+}
+
+
